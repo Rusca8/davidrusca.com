@@ -5,7 +5,7 @@ tops = {
                 2: "dodie",
                 3: "Alba Careta",
                 4: "Cristopher Larkin",
-                5: "Aurora"
+                5: "AURORA"
             },
             "songs": {
                 1: "Runaway",
