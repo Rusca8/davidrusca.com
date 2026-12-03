@@ -1,4 +1,20 @@
 tops = {
+        2026: {
+            "artists": {
+                1: "Lizzy McAlpine",
+                2: "dodie",
+                3: "Alba Careta",
+                4: "Cristopher Larkin",
+                5: "Aurora"
+            },
+            "songs": {
+                1: "Runaway",
+                2: "No Big Deal (I Love You)",
+                3: "ceilings",
+                4: "Angelina [Udolç]",
+                5: "From The Start",
+            }
+        },
         2025: {
             "artists": {
                 1: "Lizzy McAlpine",
