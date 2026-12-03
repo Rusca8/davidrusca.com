@@ -213,6 +213,7 @@ paraules = {
     205: {"temas": ["POL"], "name": _l("Privatizar y Nacionalizar"), "desc": _l("<b>Privatizar</b> es cuando una empresa que solía estar a cargo del gobierno pasa a estar en manos de una empresa privada. <b>Nacionalizar</b> es cuando cogemos una empresa que hasta ahora era privada y la convertimos en una empresa a cargo del gobierno.")},
     206: {"temas": ["PSI"], "name": _l("Liking gap"), "desc": _l("<p>La diferencia entre lo bien que <b>creemos</b> que le caemos a los demás, y lo bien que les caemos <b>en realidad</b>.</p> Es una cosa que está estudiada, y los datos dicen que por lo general nos subestimamos (que les gustamos a los demás bastante más de lo que nos parece a nosotros que les estamos gustando).")},
     207: {"temas": ["PSI", "TEC"], "name": _l("Valle inquietante"), "desc": _l("En inglés <b>uncanny valley</b>, es la idea que dice que las cosas que <i>parecen casi completamente humanas pero no consiguen parecerlo del todo</i> nos producen mucho más rechazo que las que <i>lo consiguen o no lo intentan</i>. La idea de que los robots, muñecos y personajes animados nos gustan más a medida que parecen más humanos, pero que si se acercan demasiado a parecerlo del todo sin acabar de llegar a conseguirlo, entonces nos incomodan y nos producen rechazo.")},
+    208: {"temas": ["TEC"], "name": "Coyote Time", "desc": ""},
+    209: {"temas": ["ECON"], "name": "La trampa de la filantropía", "desc": ""},
     100000000000000: {"temas": [""], "name": "", "desc": ""},
-    100000000000001: {"temas": [""], "name": "", "desc": ""},
 }
